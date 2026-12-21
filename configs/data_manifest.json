@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "vocab_size": 32000,
+  "seq_len": 2048,
+  "dtype": "uint16",
+  "splits": {
+    "monitor": {
+      "file": "monitor.bin",
+      "sha256": "000bf182f2ceba3164ce936f7f1a1926e9ce353c8f47d03ca42af6dc32c62cd3",
+      "dtype": "uint16",
+      "tokens": 1050624,
+      "raw_tokens": 1049089,
+      "num_windows": 513,
+      "effective_targets": 1048576,
+      "last_window_valid_targets": 512,
+      "documents": 939,
+      "unique_document_encoded_tokens": 1049089,
+      "source_tokens": {
+        "RedPajamaGithub": 57809,
+        "RedPajamaC4": 292416,
+        "RedPajamaCommonCrawl": 594808,
+        "RedPajamaWikipedia": 28888,
+        "RedPajamaStackExchange": 40771,
+        "RedPajamaArXiv": 34397
+      },
+      "source_documents": {
+        "RedPajamaGithub": 33,
+        "RedPajamaC4": 532,
+        "RedPajamaCommonCrawl": 295,
+        "RedPajamaWikipedia": 34,
+        "RedPajamaStackExchange": 42,
+        "RedPajamaArXiv": 3
+      },
+      "documents_file": {
+        "file": "monitor_documents.jsonl",
+        "sha256": "5aec4efa17893cdc06e58ebba5ed44391ed518c32318425c14fa16492da7cad1"
+      },
+      "sources_file": {
+        "file": "monitor_sources.bin",
+        "sha256": "a28c4e67c88fe20ba9c0c7b6d221c7311c92fd09a80094289d845ec43b5391c6"
+      },
+      "document_ids_file": {
+        "file": "monitor_document_ids.bin",
+        "sha256": "8b43b9edb1e0caceece781099850aedf1fd3d05133a11fee6e153d6490515dd0"
+      },
+      "padding_tokens": 1535
+    },
+    "final": {
+      "file": "final.bin",
+      "sha256": "c5b414a0318f3d1ec856fb52f0486ed7d5bf55a8da06280fc30b90636d710d81",
+      "dtype": "uint16",
+      "tokens": 8394752,
+      "raw_tokens": 8392707,
+      "num_windows": 4099,
+      "effective_targets": 8388608,
+      "last_window_valid_targets": 2,
+      "documents": 7155,
+      "unique_document_encoded_tokens": 8392707,
+      "source_tokens": {
+        "RedPajamaCommonCrawl": 4821419,
+        "RedPajamaC4": 2120584,
+        "RedPajamaStackExchange": 233371,
+        "RedPajamaWikipedia": 284073,
+        "RedPajamaGithub": 295636,
+        "RedPajamaArXiv": 331059,
+        "RedPajamaBook": 306565
+      },
+      "source_documents": {
+        "RedPajamaCommonCrawl": 2259,
+        "RedPajamaC4": 3912,
+        "RedPajamaStackExchange": 369,
+        "RedPajamaWikipedia": 337,
+        "RedPajamaGithub": 262,
+        "RedPajamaArXiv": 13,
+        "RedPajamaBook": 3
+      },
+      "documents_file": {
+        "file": "final_documents.jsonl",
+        "sha256": "4860251c555b4557b54a02321dd24ba48083f175b79db5f10304edb549f934a0"
+      },
+      "sources_file": {
+        "file": "final_sources.bin",
+        "sha256": "016bdfde11da0183c49ae0b3093b593bc9848f7b1a663d467aac8df15a0c9a57"
+      },
+      "document_ids_file": {
+        "file": "final_document_ids.bin",
+        "sha256": "d9d0b7711defb634a20b2fb549b18ed4f39f602f685272e31ecb26346cbfa78d"
+      },
+      "padding_tokens": 2045
+    },
+    "train": {
+      "file": "train.bin",
+      "sha256": "fc18022ef08b6c7a716c1a5a26c357169550efef1e11db8121522246789d2c74",
+      "dtype": "uint16",
+      "tokens": 16000000695,
+      "raw_tokens": 16000000695,
+      "num_windows": 7812500,
+      "effective_targets": 15992187500,
+      "last_window_valid_targets": 2047,
+      "documents": 14103129,
+      "unique_document_encoded_tokens": 16000000695,
+      "source_tokens": {
+        "RedPajamaCommonCrawl": 8482792281,
+        "RedPajamaC4": 4233070988,
+        "RedPajamaWikipedia": 585573396,
+        "RedPajamaStackExchange": 525304926,
+        "RedPajamaGithub": 813047327,
+        "RedPajamaArXiv": 707999858,
+        "RedPajamaBook": 652211919
+      },
+      "source_documents": {
+        "RedPajamaCommonCrawl": 4451078,
+        "RedPajamaC4": 7754343,
+        "RedPajamaWikipedia": 645073,
+        "RedPajamaStackExchange": 706009,
+        "RedPajamaGithub": 505687,
+        "RedPajamaArXiv": 36233,
+        "RedPajamaBook": 4706
+      },
+      "documents_file": {
+        "file": "train_documents.jsonl",
+        "sha256": "4f278b4b2fbbcd577fb2292f17fde70f07d15391a5f5f10e6503f3f4736bfece"
+      },
+      "unused_tail_tokens": 695
+    }
+  },
+  "sources": {
+    "0": "unknown",
+    "1": "RedPajamaCommonCrawl",
+    "2": "RedPajamaC4",
+    "3": "RedPajamaGithub",
+    "4": "RedPajamaBook",
+    "5": "RedPajamaArXiv",
+    "6": "RedPajamaWikipedia",
+    "7": "RedPajamaStackExchange"
+  },
+  "corpus": {
+    "repo": "gmongaras/SlimPajama-627B_Reupload",
+    "revision": "c34c22dbb10ae6b264a2f357a909d1a537141b36",
+    "shards": [
+      {
+        "split": "validation",
+        "path": "data/validation-00000-of-00030.parquet",
+        "bytes": 43013288,
+        "sha256": "7cbc827a54601f98571cd90aa81beb62adc9b9906484933c00d0ec564c0fcc33"
+      },
+      {
+        "split": "train",
+        "path": "data/train-00000-of-00250.parquet",
+        "bytes": 5991165089,
+        "sha256": "df3f0589ad1564bfd68b5e991c89601cdc3bdf5ab887f4427aca6ae1df8a4f84"
+      },
+      {
+        "split": "train",
+        "path": "data/train-00001-of-00250.parquet",
+        "bytes": 6004345489,
+        "sha256": "e81b5bb386faa80899c8c2769cb468e6dbae0fed9cccea1b636e5d98b4bcf138"
+      },
+      {
+        "split": "train",
+        "path": "data/train-00002-of-00250.parquet",
+        "bytes": 6040745411,
+        "sha256": "54a2d80dc863ecb1134cfd9f4684eb5811c94cf21d17bf16f6d262b43c6b9c07"
+      },
+      {
+        "split": "train",
+        "path": "data/train-00003-of-00250.parquet",
+        "bytes": 6012004553,
+        "sha256": "920d5452ac80c3f0cc5afee644504112316dd142dbc8b83d8232189055dc1541"
+      },
+      {
+        "split": "train",
+        "path": "data/train-00004-of-00250.parquet",
+        "bytes": 5995535677,
+        "sha256": "9793edcc095bc14de481a31d9291e5e7ba42dc082228aa522fb3b36edd198d3f"
+      },
+      {
+        "split": "train",
+        "path": "data/train-00005-of-00250.parquet",
+        "bytes": 6024147306,
+        "sha256": "f3cd402fd1dfe34b8578e0c7ce316be92809ed3dc7bc5a8226524b21b17645b9"
+      }
+    ],
+    "selection": "fixed prefix of pinned shards; original within-shard source mix; not full-corpus sampling"
+  },
+  "tokenizer": {
+    "repo": "fla-hub/transformer-1.3B-100B",
+    "revision": "d6f66f4181fa669e5863327815b44533e3a395e7",
+    "sha256": "fc4f0bd70b3709312d9d1d9e5ba674794b6bc5abc17429897a540f93882f25fc",
+    "files": {
+      "tokenizer.json": "fc4f0bd70b3709312d9d1d9e5ba674794b6bc5abc17429897a540f93882f25fc",
+      "tokenizer_config.json": "747ec99bae3fd9d7bf9c3b9172e5ca0d82ca0d23d64a58ef1752b612f196817b",
+      "special_tokens_map.json": "6fa06efa2785e450051989a6f8fb4416b10149ded485ddd3f127a40734f5cfd0"
+    },
+    "add_bos_token": true,
+    "add_eos_token": false
+  },
+  "deduplication": {
+    "key": "SHA256 UTF-8 exact full document text",
+    "within_and_across_splits": true,
+    "excluded": {
+      "train->train": 87
+    },
+    "documents": {
+      "monitor": 939,
+      "final": 7155,
+      "train": 14103129
+    },
+    "database_sha256": "550b09a38a39b38a90ef0ea2618913feb57d50ff946557a0560197b570f66588"
+  },
+  "packing": {
+    "nonoverlapping_windows": true,
+    "cross_document_context": true,
+    "window_state_reset": true,
+    "automatic_repetition": false,
+    "mask": "first valid_targets shifted targets in each window; padding excluded"
+  },
+  "requested_train_tokens": 16000000000,
+  "created_unix": 1793968461.6355922
+}

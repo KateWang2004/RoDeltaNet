@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "seed": 42,
+  "total_steps": 30000,
+  "schedule_steps": 30000,
+  "warmup_steps": 1024,
+  "min_lr_ratio": 0.1,
+  "precision": "bf16",
+  "precision_policy": "bf16_fp32_prefix4",
+  "early_stopping": false,
+  "keep_local_checkpoints": 2,
+  "expected_data_manifest_sha256": "a0cff6acfd19b853d48dd293aa79c0baf28318d337e7bd7fc0b88accd2d86cb7",
+  "optimizer": {
+    "lr": 0.0004,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "clip_norm": 1.0
+  },
+  "job_name": "prevexit-key-r128-s42",
+  "arm": "rku_clip_gamma1",
+  "world_size": 16,
+  "nodes": 2,
+  "cards_per_node": 8,
+  "microbatch": 16,
+  "gradient_accumulation": 1,
+  "stage_stop_at": 30000,
+  "save_every": 512,
+  "eval_every": 1024,
+  "r_rule": "raw_key",
+  "eta": 0.003528460949266985,
+  "lambda_multiple": null,
+  "clip_lower": null,
+  "clip_upper": null,
+  "r_monitor": {
+    "every": 1024,
+    "extra_steps": [
+      16,
+      32,
+      64
+    ],
+    "window_indices": [
+      0,
+      128,
+      256,
+      384
+    ],
+    "old_chunks": [
+      1,
+      16,
+      31
+    ],
+    "old_positions": [
+      0,
+      31,
+      63
+    ],
+    "precision": "fp32",
+    "save_old_samples": true
+  },
+  "early_sampling": {
+    "through": 1024,
+    "every": 128
+  },
+  "reference_mode": "previous_gdn",
+  "update_rule": "key_only",
+  "summary_rank": 128
+}

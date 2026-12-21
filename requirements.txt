@@ -1,0 +1,3 @@
+# CPU smoke test only. Use the matching Ascend environment for the 16-NPU run.
+torch>=2.7
+numpy>=1.26
